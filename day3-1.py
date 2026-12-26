@@ -60,3 +60,4 @@ with open("day3_input.txt") as infile:
             square_count += find_square(grid, x, y)
 
     print(square_count)
+
